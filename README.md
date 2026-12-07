@@ -53,6 +53,32 @@ A handful of files need to be updated to better customize your chapter's webpage
 
 `_sass/bootswatch/dist/united/_variables.scss` -- This controls the variables for colors and font for the webpage, currently defaults are kept and minor changes were made to align to the [DSA style guide](https://design.dsausa.org/national-identity/color-palette/)
 
+### Local Testing
+For local testing, if you already have [git](https://git-scm.com/), install [Ruby](https://www.ruby-lang.org/en/).
+
+Make sure you `git clone` this repo:
+
+```sh
+git clone <ssh-or-html-repo-url>
+cd <repo-name>
+```
+
+You can run the project locally via the following:
+
+```sh
+# install jekyll and bundler
+gem install bundler:2.5.22 jekyll
+
+# install this project's dependencies
+bundle install
+
+# run the project
+bundle exec jekyll serve
+# should default to serving on "http://localhost:4000"
+```
+
+Check out the website for [Jekyll](https://jekyllrb.com/) for more info on customization and documentation.
+
 ## Domain Name
 TBD, needs to be agreed on but proposed to use chapter.dsausa.org as the backbone for these websites. Gitlab supports [custom domain names with https here](https://docs.gitlab.com/ee/user/project/pages/custom_domains_ssl_tls_certification/index.html)
 
